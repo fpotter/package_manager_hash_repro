@@ -337,7 +337,7 @@
           "REPO_MAPPING:tar.bzl+,aspect_bazel_lib aspect_bazel_lib+",
           "REPO_MAPPING:tar.bzl+,bazel_skylib bazel_skylib+",
           "REPO_MAPPING:tar.bzl+,tar.bzl tar.bzl+",
-          "FILE:@@//package.json 5d710ecb10a2836c0a7661205c75664e511b9958ea320a2b8e91a6d81e201932"
+          "FILE:@@//package.json 1056f8e383b334daaa122e74458ba1a2b483050f37722cd122a5a42ac05d1982"
         ],
         "generatedRepoSpecs": {
           "pnpm": {
@@ -348,7 +348,7 @@
               "root_package": "",
               "link_workspace": "",
               "link_packages": {},
-              "integrity": "sha512-z5mYIiFi3YWGTQqBAueJLnukzq3rv1ox+cL85I384xepxTufZGTR75BCy6LgKuAqn3wUOitDjNk8kYQPAZK53Q==",
+              "integrity": "sha512-cf9998222162dd85864d0a8102e7892e7ba4ceadebbf5a31f9c2fce48dfce317a9c53b9f6464d1ef9042cba2e02ae02a9f7c143a2b438cd93c91840f0192b9dd",
               "url": "",
               "commit": "",
               "patch_args": [
